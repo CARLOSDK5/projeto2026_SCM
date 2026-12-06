@@ -1,1 +1,1 @@
-# projeto2026_SCM
+# projeto2026_SCMMudancas solicitadas pelo time de operacoes
